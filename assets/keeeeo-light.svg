@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -38 306 86" width="306" height="86" role="img" aria-label="keeeeo">
+  <style>
+    path { fill: none; stroke: #1f2328; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round;
+           stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .6s cubic-bezier(.3,.7,.2,1) forwards; }
+    .o { stroke: #2449e8; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { path { animation: none; stroke-dashoffset: 0; } }
+  </style>
+  <!-- k -->
+  <path pathLength="1" d="M2 -30 V40" style="animation-delay:0s"/>
+  <path pathLength="1" d="M30 2 L4 26" style="animation-delay:.15s"/>
+  <path pathLength="1" d="M14 16 L32 40" style="animation-delay:.25s"/>
+  <!-- e e e e -->
+  <path pathLength="1" transform="translate(48 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.4s"/>
+  <path pathLength="1" transform="translate(98 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.55s"/>
+  <path pathLength="1" transform="translate(148 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.7s"/>
+  <path pathLength="1" transform="translate(198 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.85s"/>
+  <!-- o -->
+  <path pathLength="1" class="o" transform="translate(248 0)" d="M38 20 A18 18 0 1 0 2 20 A18 18 0 1 0 38 20" style="animation-delay:1.05s"/>
+</svg>
