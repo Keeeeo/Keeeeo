@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" width="1120" height="680" role="img" aria-label="3D GitHub activity graph: 580 contributions (2025-12-21 to 2026-12-25)">
-  <style>.t polygon{stroke-width:.45;stroke-linejoin:round}.b0t{fill:#eaeef2;stroke:#d0d7de}.b0l{fill:#dce2e8;stroke:#d0d7de}.b0r{fill:#cdd5dd;stroke:#d0d7de}.b1t{fill:#9eb7fb;stroke:#ffffff}.b1l{fill:#7c9cf7;stroke:#ffffff}.b1r{fill:#5f82eb;stroke:#ffffff}.b2t{fill:#6c8ff7;stroke:#ffffff}.b2l{fill:#4c72e8;stroke:#ffffff}.b2r{fill:#3558cc;stroke:#ffffff}.b3t{fill:#3d63eb;stroke:#ffffff}.b3l{fill:#2449e8;stroke:#ffffff}.b3r{fill:#1a38b8;stroke:#ffffff}.b4t{fill:#1f3fd1;stroke:#ffffff}.b4l{fill:#1630ab;stroke:#ffffff}.b4r{fill:#0f2382;stroke:#ffffff}</style>
-  <rect x="0.5" y="0.5" width="1119" height="679" rx="12" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+  <style>.t polygon{stroke-width:.45;stroke-linejoin:round}.b0t{fill:#eff2f5;stroke:#d0d7de}.b0l{fill:#e2e6ea;stroke:#d0d7de}.b0r{fill:#d4dae0;stroke:#d0d7de}.b1t{fill:#b8c0c9;stroke:#ffffff}.b1l{fill:#9da6b0;stroke:#ffffff}.b1r{fill:#838c96;stroke:#ffffff}.b2t{fill:#7d8590;stroke:#ffffff}.b2l{fill:#656d76;stroke:#ffffff}.b2r{fill:#4e565e;stroke:#ffffff}.b3t{fill:#424a53;stroke:#ffffff}.b3l{fill:#2f363d;stroke:#ffffff}.b3r{fill:#22272c;stroke:#ffffff}.b4t{fill:#181c20;stroke:#ffffff}.b4l{fill:#0e1114;stroke:#ffffff}.b4r{fill:#07090b;stroke:#ffffff}</style>
+  <rect x="0.5" y="0.5" width="1119" height="679" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
   <text x="1092" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="#59636e">2025-12-21 / 2026-12-25</text>
 
   <!-- 5-axis logarithmic contribution radar -->
-  <polygon points="900.0,205.4 908.2,211.3 905.1,221.0 894.9,221.0 891.8,211.3" fill="none" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="900.0,205.4 908.2,211.3 905.1,221.0 894.9,221.0 891.8,211.3" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="905.0" y="208.4" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#59636e">1</text>
-  <polygon points="900.0,180.5 931.8,203.7 919.7,241.1 880.3,241.1 868.2,203.7" fill="none" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="900.0,180.5 931.8,203.7 919.7,241.1 880.3,241.1 868.2,203.7" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="905.0" y="183.5" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#59636e">10</text>
-  <polygon points="900.0,155.7 955.5,196.0 934.3,261.2 865.7,261.2 844.5,196.0" fill="none" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="900.0,155.7 955.5,196.0 934.3,261.2 865.7,261.2 844.5,196.0" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="905.0" y="158.7" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#59636e">100</text>
-  <polygon points="900.0,130.8 979.1,188.3 948.9,281.3 851.1,281.3 820.9,188.3" fill="none" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="900.0,130.8 979.1,188.3 948.9,281.3 851.1,281.3 820.9,188.3" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="905.0" y="133.8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#59636e">1K</text>
-  <polygon points="900.0,106.0 1002.7,180.6 963.5,301.4 836.5,301.4 797.3,180.6" fill="none" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
+  <polygon points="900.0,106.0 1002.7,180.6 963.5,301.4 836.5,301.4 797.3,180.6" fill="none" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
   <text x="905.0" y="109.0" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="9.5" fill="#59636e">10K</text>
-  <line x1="900.0" y1="214.0" x2="900.0" y2="106.0" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="900.0" y="92.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2449e8">Commit</text>
-  <line x1="900.0" y1="214.0" x2="1002.7" y2="180.6" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="1014.1" y="179.1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2449e8">Issue</text>
-  <line x1="900.0" y1="214.0" x2="963.5" y2="301.4" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="970.5" y="319.9" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2449e8">PullReq</text>
-  <line x1="900.0" y1="214.0" x2="836.5" y2="301.4" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="829.5" y="319.9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2449e8">Review</text>
-  <line x1="900.0" y1="214.0" x2="797.3" y2="180.6" stroke="#c2cde0" stroke-width="1" stroke-dasharray="3 3"/>
-  <text x="785.9" y="179.1" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2449e8">Repo</text>
-  <polygon points="900.0,136.7 908.2,211.3 916.4,236.6 894.9,221.0 867.2,203.3" fill="rgba(36, 73, 232, 0.20)" stroke="#2449e8" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="900.0" y1="214.0" x2="900.0" y2="106.0" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="900.0" y="92.0" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2f363d">Commit</text>
+  <line x1="900.0" y1="214.0" x2="1002.7" y2="180.6" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="1014.1" y="179.1" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2f363d">Issue</text>
+  <line x1="900.0" y1="214.0" x2="963.5" y2="301.4" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="970.5" y="319.9" text-anchor="start" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2f363d">PullReq</text>
+  <line x1="900.0" y1="214.0" x2="836.5" y2="301.4" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="829.5" y="319.9" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2f363d">Review</text>
+  <line x1="900.0" y1="214.0" x2="797.3" y2="180.6" stroke="#d0d7de" stroke-width="1" stroke-dasharray="3 3"/>
+  <text x="785.9" y="179.1" text-anchor="end" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="500" fill="#2f363d">Repo</text>
+  <polygon points="900.0,136.7 908.2,211.3 916.4,236.6 894.9,221.0 867.2,203.3" fill="rgba(24, 28, 32, 0.14)" stroke="#24292f" stroke-width="2" stroke-linejoin="round"/>
 
   <!-- 3D isometric 53-week contribution terrain -->
   <g class="t">
@@ -32,25 +32,25 @@
   </g>
 
   <!-- Top languages donut -->
-  <path d="M 148.0 424.0 A 80 80 0 0 1 225.1 525.3 L 190.4 515.7 A 44 44 0 0 0 148.0 460.0 Z" fill="#3178c6"><title>TypeScript: 29.3%</title></path>
-  <path d="M 225.1 525.3 A 80 80 0 0 1 130.4 582.0 L 138.3 546.9 A 44 44 0 0 0 190.4 515.7 Z" fill="#f1e05a"><title>JavaScript: 24.3%</title></path>
-  <path d="M 130.4 582.0 A 80 80 0 0 1 70.5 523.9 L 105.4 514.9 A 44 44 0 0 0 138.3 546.9 Z" fill="#3572A5"><title>Python: 17.5%</title></path>
-  <path d="M 70.5 523.9 A 80 80 0 0 1 78.9 463.7 L 110.0 481.8 A 44 44 0 0 0 105.4 514.9 Z" fill="#f34b7d"><title>C++: 12.4%</title></path>
-  <path d="M 78.9 463.7 A 80 80 0 0 1 110.1 433.5 L 127.2 465.2 A 44 44 0 0 0 110.0 481.8 Z" fill="#336790"><title>PLpgSQL: 8.7%</title></path>
-  <path d="M 110.1 433.5 A 80 80 0 0 1 148.0 424.0 L 148.0 460.0 A 44 44 0 0 0 127.2 465.2 Z" fill="#8c959f"><title>Other: 7.8%</title></path>
-  <rect x="252.0" y="437.0" width="12" height="12" rx="2.5" fill="#3178c6"/>
-  <text x="271.0" y="448.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">TypeScript <tspan fill="#59636e" font-size="11.5">29%</tspan></text>
-  <rect x="252.0" y="461.0" width="12" height="12" rx="2.5" fill="#f1e05a"/>
-  <text x="271.0" y="472.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">JavaScript <tspan fill="#59636e" font-size="11.5">24%</tspan></text>
-  <rect x="252.0" y="485.0" width="12" height="12" rx="2.5" fill="#3572A5"/>
-  <text x="271.0" y="496.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">Python <tspan fill="#59636e" font-size="11.5">17%</tspan></text>
-  <rect x="252.0" y="509.0" width="12" height="12" rx="2.5" fill="#f34b7d"/>
-  <text x="271.0" y="520.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">C++ <tspan fill="#59636e" font-size="11.5">12%</tspan></text>
-  <rect x="252.0" y="533.0" width="12" height="12" rx="2.5" fill="#336790"/>
-  <text x="271.0" y="544.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">PLpgSQL <tspan fill="#59636e" font-size="11.5">9%</tspan></text>
-  <rect x="252.0" y="557.0" width="12" height="12" rx="2.5" fill="#8c959f"/>
-  <text x="271.0" y="568.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#1f2328">Other <tspan fill="#59636e" font-size="11.5">8%</tspan></text>
+  <path d="M 148.0 424.0 A 80 80 0 0 1 225.1 525.3 L 190.4 515.7 A 44 44 0 0 0 148.0 460.0 Z" fill="#181c20"><title>TypeScript: 29.3%</title></path>
+  <path d="M 225.1 525.3 A 80 80 0 0 1 130.4 582.0 L 138.3 546.9 A 44 44 0 0 0 190.4 515.7 Z" fill="#424a53"><title>JavaScript: 24.3%</title></path>
+  <path d="M 130.4 582.0 A 80 80 0 0 1 70.5 523.9 L 105.4 514.9 A 44 44 0 0 0 138.3 546.9 Z" fill="#68707a"><title>Python: 17.5%</title></path>
+  <path d="M 70.5 523.9 A 80 80 0 0 1 78.9 463.7 L 110.0 481.8 A 44 44 0 0 0 105.4 514.9 Z" fill="#8c959f"><title>C++: 12.4%</title></path>
+  <path d="M 78.9 463.7 A 80 80 0 0 1 110.1 433.5 L 127.2 465.2 A 44 44 0 0 0 110.0 481.8 Z" fill="#b4bcc5"><title>PLpgSQL: 8.7%</title></path>
+  <path d="M 110.1 433.5 A 80 80 0 0 1 148.0 424.0 L 148.0 460.0 A 44 44 0 0 0 127.2 465.2 Z" fill="#d8dee4"><title>Other: 7.8%</title></path>
+  <rect x="252.0" y="437.0" width="12" height="12" rx="2.5" fill="#181c20"/>
+  <text x="271.0" y="448.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">TypeScript <tspan fill="#59636e" font-size="11.5">29%</tspan></text>
+  <rect x="252.0" y="461.0" width="12" height="12" rx="2.5" fill="#424a53"/>
+  <text x="271.0" y="472.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">JavaScript <tspan fill="#59636e" font-size="11.5">24%</tspan></text>
+  <rect x="252.0" y="485.0" width="12" height="12" rx="2.5" fill="#68707a"/>
+  <text x="271.0" y="496.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">Python <tspan fill="#59636e" font-size="11.5">17%</tspan></text>
+  <rect x="252.0" y="509.0" width="12" height="12" rx="2.5" fill="#8c959f"/>
+  <text x="271.0" y="520.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">C++ <tspan fill="#59636e" font-size="11.5">12%</tspan></text>
+  <rect x="252.0" y="533.0" width="12" height="12" rx="2.5" fill="#b4bcc5"/>
+  <text x="271.0" y="544.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">PLpgSQL <tspan fill="#59636e" font-size="11.5">9%</tspan></text>
+  <rect x="252.0" y="557.0" width="12" height="12" rx="2.5" fill="#d8dee4"/>
+  <text x="271.0" y="568.0" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" fill="#181c20">Other <tspan fill="#59636e" font-size="11.5">8%</tspan></text>
 
   <!-- Summary metrics -->
-  <text x="515" y="652" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><tspan font-size="22" font-weight="700" fill="#2449e8">580</tspan> <tspan font-size="14" fill="#59636e">contributions</tspan><tspan dx="28" font-size="22" font-weight="700" fill="#1f2328">11</tspan> <tspan font-size="14" fill="#59636e">repos</tspan></text>
+  <text x="515" y="652" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"><tspan font-size="22" font-weight="700" fill="#181c20">580</tspan> <tspan font-size="14" fill="#59636e">contributions</tspan><tspan dx="28" font-size="22" font-weight="700" fill="#181c20">11</tspan> <tspan font-size="14" fill="#59636e">repos</tspan></text>
 </svg>

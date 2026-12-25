@@ -56,52 +56,55 @@ query($login: String!) {
 THEMES = {
     "dark": {
         "bg": "#0d1117",
-        "border": "#21262d",
-        "fg": "#e6edf3",
+        "border": "#262b33",
+        "fg": "#f0f6fc",
         "muted": "#8b949e",
         "faint": "#484f58",
-        "accent": "#6b8cff",
-        "accentLabel": "#8fb0ff",
-        "tileTop": "#1b222c",
-        "tileLeft": "#141a22",
-        "tileRight": "#0f141b",
-        "tileStroke": "#242c37",
+        "accent": "#f0f6fc",
+        "accentLabel": "#c9d1d9",
+        "tileTop": "#1b1f24",
+        "tileLeft": "#14171c",
+        "tileRight": "#0f1216",
+        "tileStroke": "#24292f",
         "barStroke": "#0d1117",
-        # 4 intensity levels: (top, left, right)
+        # 4 monochrome silver-to-white isometric levels: (top, left, right)
         "levels": [
-            ("#3a5ccc", "#2944a3", "#1e327a"),
-            ("#5478f0", "#3d5cc4", "#2d4599"),
-            ("#7597ff", "#5576db", "#3e5ab0"),
-            ("#9bb6ff", "#7090eb", "#5170c9"),
+            ("#4b535d", "#3a4149", "#2c3138"),
+            ("#7a8490", "#616a75", "#4b525b"),
+            ("#b8c0c9", "#959da6", "#767e87"),
+            ("#f3f6f9", "#cfd6de", "#a8b0b9"),
         ],
-        "radarRing": "#33415c",
-        "radarFill": "rgba(107, 140, 255, 0.28)",
-        "radarStroke": "#8fb0ff",
-        "otherLang": "#484f58",
+        "radarRing": "#30363d",
+        "radarFill": "rgba(240, 246, 252, 0.18)",
+        "radarStroke": "#d0d7de",
+        "donutShades": ["#f0f6fc", "#c4cbd3", "#969ea8", "#6e7681", "#4b525a", "#2d333b"],
+        "otherLang": "#2d333b",
     },
     "light": {
         "bg": "#ffffff",
-        "border": "#d1d9e0",
-        "fg": "#1f2328",
+        "border": "#d0d7de",
+        "fg": "#181c20",
         "muted": "#59636e",
         "faint": "#8c959f",
-        "accent": "#2449e8",
-        "accentLabel": "#2449e8",
-        "tileTop": "#eaeef2",
-        "tileLeft": "#dce2e8",
-        "tileRight": "#cdd5dd",
+        "accent": "#181c20",
+        "accentLabel": "#2f363d",
+        "tileTop": "#eff2f5",
+        "tileLeft": "#e2e6ea",
+        "tileRight": "#d4dae0",
         "tileStroke": "#d0d7de",
         "barStroke": "#ffffff",
+        # 4 monochrome graphite-to-obsidian isometric levels: (top, left, right)
         "levels": [
-            ("#9eb7fb", "#7c9cf7", "#5f82eb"),
-            ("#6c8ff7", "#4c72e8", "#3558cc"),
-            ("#3d63eb", "#2449e8", "#1a38b8"),
-            ("#1f3fd1", "#1630ab", "#0f2382"),
+            ("#b8c0c9", "#9da6b0", "#838c96"),
+            ("#7d8590", "#656d76", "#4e565e"),
+            ("#424a53", "#2f363d", "#22272c"),
+            ("#181c20", "#0e1114", "#07090b"),
         ],
-        "radarRing": "#c2cde0",
-        "radarFill": "rgba(36, 73, 232, 0.20)",
-        "radarStroke": "#2449e8",
-        "otherLang": "#8c959f",
+        "radarRing": "#d0d7de",
+        "radarFill": "rgba(24, 28, 32, 0.14)",
+        "radarStroke": "#24292f",
+        "donutShades": ["#181c20", "#424a53", "#68707a", "#8c959f", "#b4bcc5", "#d8dee4"],
+        "otherLang": "#d8dee4",
     },
 }
 
@@ -284,10 +287,11 @@ def render_svg(user: dict, mode: str) -> str:
             lang_totals[name] = [prev[0] + sz, color]
 
     sorted_langs = sorted(lang_totals.items(), key=lambda kv: -kv[1][0])
-    top_langs = [(n, sz, col) for n, (sz, col) in sorted_langs[:5]]
+    shades = c["donutShades"]
+    top_langs = [(n, sz, shades[i]) for i, (n, (sz, _)) in enumerate(sorted_langs[:5])]
     other_sz = sum(sz for _, (sz, _) in sorted_langs[5:])
     if other_sz > 0:
-        top_langs.append(("Other", other_sz, c["otherLang"]))
+        top_langs.append(("Other", other_sz, shades[min(len(top_langs), len(shades) - 1)]))
 
     # Isometric 3D calendar terrain (53 weeks x 7 days, back-to-front painter's order)
     dx, dy = 15.2, 8.75
