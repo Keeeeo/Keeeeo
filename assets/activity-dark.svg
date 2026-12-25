@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 108" width="760" height="108" role="img" aria-label="Recent GitHub activity: 577 contributions over the past year">
+  <style>
+    .b { transform-box: fill-box; transform-origin: center bottom; transform: scaleY(0); animation: rise .45s cubic-bezier(.22,1,.36,1) forwards; }
+    @keyframes rise { to { transform: scaleY(1); } }
+    @media (prefers-reduced-motion: reduce) { .b { animation: none; transform: scaleY(1); } }
+  </style>
+  <text x="0" y="14" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Weekly commits · last 6 months</text>
+  <text x="760" y="14" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#8b949e">577 contributions / yr</text>
+  <line x1="0" y1="76.5" x2="760" y2="76.5" stroke="#262c36" stroke-width="1"/>
+  <rect class="b" x="9.6" y="74" width="10" height="2" rx="2" fill="#262c36" style="animation-delay:0.0s"><title>2026-06-28: 0 contributions</title></rect>
+  <rect class="b" x="38.8" y="74" width="10" height="2" rx="2" fill="#262c36" style="animation-delay:0.02s"><title>2026-07-05: 0 contributions</title></rect>
+  <rect class="b" x="68.1" y="72" width="10" height="4" rx="2" fill="#6e7681" style="animation-delay:0.04s"><title>2026-07-12: 2 contributions</title></rect>
+  <rect class="b" x="97.3" y="72" width="10" height="4" rx="2" fill="#6e7681" style="animation-delay:0.06s"><title>2026-07-19: 9 contributions</title></rect>
+  <rect class="b" x="126.5" y="74" width="10" height="2" rx="2" fill="#262c36" style="animation-delay:0.08s"><title>2026-07-26: 0 contributions</title></rect>
+  <rect class="b" x="155.8" y="67" width="10" height="9" rx="2" fill="#6e7681" style="animation-delay:0.1s"><title>2026-08-02: 21 contributions</title></rect>
+  <rect class="b" x="185.0" y="30" width="10" height="46" rx="2" fill="#6b8cff" style="animation-delay:0.12s"><title>2026-08-09: 104 contributions</title></rect>
+  <rect class="b" x="214.2" y="58" width="10" height="18" rx="2" fill="#6e7681" style="animation-delay:0.14s"><title>2026-08-16: 41 contributions</title></rect>
+  <rect class="b" x="243.5" y="45" width="10" height="31" rx="2" fill="#e6edf3" style="animation-delay:0.16s"><title>2026-08-23: 71 contributions</title></rect>
+  <rect class="b" x="272.7" y="57" width="10" height="19" rx="2" fill="#6e7681" style="animation-delay:0.18s"><title>2026-08-30: 44 contributions</title></rect>
+  <rect class="b" x="301.9" y="55" width="10" height="21" rx="2" fill="#e6edf3" style="animation-delay:0.2s"><title>2026-09-06: 47 contributions</title></rect>
+  <rect class="b" x="331.2" y="67" width="10" height="9" rx="2" fill="#6e7681" style="animation-delay:0.22s"><title>2026-09-13: 21 contributions</title></rect>
+  <rect class="b" x="360.4" y="66" width="10" height="10" rx="2" fill="#6e7681" style="animation-delay:0.24s"><title>2026-09-20: 23 contributions</title></rect>
+  <rect class="b" x="389.6" y="65" width="10" height="11" rx="2" fill="#6e7681" style="animation-delay:0.26s"><title>2026-09-27: 24 contributions</title></rect>
+  <rect class="b" x="418.8" y="68" width="10" height="8" rx="2" fill="#6e7681" style="animation-delay:0.28s"><title>2026-10-04: 18 contributions</title></rect>
+  <rect class="b" x="448.1" y="70" width="10" height="6" rx="2" fill="#6e7681" style="animation-delay:0.3s"><title>2026-10-11: 13 contributions</title></rect>
+  <rect class="b" x="477.3" y="64" width="10" height="12" rx="2" fill="#6e7681" style="animation-delay:0.32s"><title>2026-10-18: 28 contributions</title></rect>
+  <rect class="b" x="506.5" y="60" width="10" height="16" rx="2" fill="#6e7681" style="animation-delay:0.34s"><title>2026-10-25: 37 contributions</title></rect>
+  <rect class="b" x="535.8" y="64" width="10" height="12" rx="2" fill="#6e7681" style="animation-delay:0.36s"><title>2026-11-01: 28 contributions</title></rect>
+  <rect class="b" x="565.0" y="72" width="10" height="4" rx="2" fill="#6e7681" style="animation-delay:0.38s"><title>2026-11-08: 2 contributions</title></rect>
+  <rect class="b" x="594.2" y="69" width="10" height="7" rx="2" fill="#6e7681" style="animation-delay:0.4s"><title>2026-11-15: 15 contributions</title></rect>
+  <rect class="b" x="623.5" y="68" width="10" height="8" rx="2" fill="#6e7681" style="animation-delay:0.42s"><title>2026-11-22: 19 contributions</title></rect>
+  <rect class="b" x="652.7" y="72" width="10" height="4" rx="2" fill="#6e7681" style="animation-delay:0.44s"><title>2026-11-29: 1 contributions</title></rect>
+  <rect class="b" x="681.9" y="74" width="10" height="2" rx="2" fill="#262c36" style="animation-delay:0.46s"><title>2026-12-06: 0 contributions</title></rect>
+  <rect class="b" x="711.2" y="74" width="10" height="2" rx="2" fill="#262c36" style="animation-delay:0.48s"><title>2026-12-13: 0 contributions</title></rect>
+  <rect class="b" x="740.4" y="72" width="10" height="4" rx="2" fill="#6e7681" style="animation-delay:0.5s"><title>2026-12-20: 2 contributions</title></rect>
+  <text x="0" y="96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656d76">Jun</text>
+  <text x="380" y="96" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656d76">Sep</text>
+  <text x="760" y="96" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#656d76">Dec</text>
+</svg>
