@@ -31,5 +31,5 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <img alt="Recent GitHub activity" src="./assets/activity-light.svg" width="760">
+  <img alt="Recent GitHub activity" src="./assets/activity-light.svg" width="790">
 </picture>
