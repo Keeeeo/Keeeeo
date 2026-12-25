@@ -10,14 +10,14 @@
 <h4 align="center">Stack</h4>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/typescript-dark.svg"><img alt="TypeScript" src="./assets/stack/typescript-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/javascript-dark.svg"><img alt="JavaScript" src="./assets/stack/javascript-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" src="./assets/stack/react-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextdotjs-dark.svg"><img alt="Next.js" src="./assets/stack/nextdotjs-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tailwindcss-dark.svg"><img alt="Tailwind CSS" src="./assets/stack/tailwindcss-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/supabase-dark.svg"><img alt="Supabase" src="./assets/stack/supabase-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/python-dark.svg"><img alt="Python" src="./assets/stack/python-light.svg" height="46"></picture>&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cplusplus-dark.svg"><img alt="C++" src="./assets/stack/cplusplus-light.svg" height="46"></picture>
+  <img src="./assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/react.svg" alt="React" title="React" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextjs-dark.svg"><img src="./assets/stack/nextjs-light.svg" alt="Next.js" title="Next.js" width="32" height="32"></picture>&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/supabase.svg" alt="Supabase" title="Supabase" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/python.svg" alt="Python" title="Python" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/cplusplus.svg" alt="C++" title="C++" width="32" height="32">
 </p>
 
 #### Recent activity
