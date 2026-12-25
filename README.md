@@ -7,13 +7,6 @@
 
 <a href="https://www.linkedin.com/in/keith-siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/icons/linkedin-light.svg" width="20"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/keithzheddrick.siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/facebook-dark.svg"><img alt="Facebook" src="./assets/icons/facebook-light.svg" width="20"></picture></a>
 
-#### Featured Projects
-
-<p>
-  <a href="https://www.picklecourtsgensan.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/picklecourts-dark.svg"><img alt="PickleCourts GenSan — Court directory and map for General Santos" src="./assets/projects/picklecourts-light.svg" width="390"></picture></a>&nbsp;
-  <a href="https://medical-two-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/medical-dark.svg"><img alt="MS Medical Trading — Laboratory equipment and diagnostic supplies" src="./assets/projects/medical-light.svg" width="390"></picture></a>
-</p>
-
 <h4 align="center">Stack</h4>
 
 <p align="center">
@@ -33,3 +26,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
   <img alt="Recent GitHub activity" src="./assets/activity-light.svg" width="790">
 </picture>
+
+#### Featured Projects
+
+<p>
+  <a href="https://www.picklecourtsgensan.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/picklecourts-dark.svg"><img alt="PickleCourts GenSan — Court directory and map for General Santos" src="./assets/projects/picklecourts-light.svg" width="390"></picture></a>&nbsp;
+  <a href="https://medical-two-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/medical-dark.svg"><img alt="MS Medical Trading — Laboratory equipment and diagnostic supplies" src="./assets/projects/medical-light.svg" width="390"></picture></a>
+</p>
