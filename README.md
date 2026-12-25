@@ -9,7 +9,7 @@ Full-stack developer · cybersecurity analyst
 <a href="https://www.linkedin.com/in/keith-siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/icons/linkedin-light.svg" width="22"></picture></a>&nbsp;&nbsp;
 <a href="https://www.facebook.com/keithzheddrick.siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/facebook-dark.svg"><img alt="Facebook" src="./assets/icons/facebook-light.svg" width="22"></picture></a>
 
-<br>
+#### Projects
 
 <table>
   <tr>
@@ -27,3 +27,16 @@ Full-stack developer · cybersecurity analyst
     </td>
   </tr>
 </table>
+
+#### Stack
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/typescript-dark.svg"><img alt="TypeScript" src="./assets/stack/typescript-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/javascript-dark.svg"><img alt="JavaScript" src="./assets/stack/javascript-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/react-dark.svg"><img alt="React" src="./assets/stack/react-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/nextdotjs-dark.svg"><img alt="Next.js" src="./assets/stack/nextdotjs-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/tailwindcss-dark.svg"><img alt="Tailwind CSS" src="./assets/stack/tailwindcss-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/supabase-dark.svg"><img alt="Supabase" src="./assets/stack/supabase-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/python-dark.svg"><img alt="Python" src="./assets/stack/python-light.svg" height="30"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/cplusplus-dark.svg"><img alt="C++" src="./assets/stack/cplusplus-light.svg" height="30"></picture>
+</p>
