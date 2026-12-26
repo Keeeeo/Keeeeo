@@ -21,7 +21,9 @@
   <img src="./assets/stack/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="32" height="32">&nbsp;&nbsp;&nbsp;
   <img src="./assets/stack/supabase.svg" alt="Supabase" title="Supabase" width="32" height="32">&nbsp;&nbsp;&nbsp;
   <img src="./assets/stack/python.svg" alt="Python" title="Python" width="32" height="32">&nbsp;&nbsp;&nbsp;
-  <img src="./assets/stack/cplusplus.svg" alt="C++" title="C++" width="32" height="32">
+  <img src="./assets/stack/cplusplus.svg" alt="C++" title="C++" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/vercel-dark.svg"><img src="./assets/stack/vercel-light.svg" alt="Vercel" title="Vercel" width="32" height="32"></picture>&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/cloudflare.svg" alt="Cloudflare" title="Cloudflare" width="32" height="32">
 </p>
 
 #### Recent activity
