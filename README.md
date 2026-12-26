@@ -39,5 +39,5 @@ Full-Stack Developer
 
 <p>
   <a href="https://www.picklecourtsgensan.site/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/picklecourts-dark.svg"><img alt="PickleCourts GenSan — Court directory and map for General Santos" src="./assets/projects/picklecourts-light.svg" width="390"></picture></a>&nbsp;
-  <a href="https://medical-two-rho.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/medical-dark.svg"><img alt="MS Medical Trading — Laboratory equipment and diagnostic supplies" src="./assets/projects/medical-light.svg" width="390"></picture></a>
+  <a href="https://msmedicaltrading.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/projects/medical-dark.svg"><img alt="MS Medical Trading — Laboratory equipment and diagnostic supplies" src="./assets/projects/medical-light.svg" width="390"></picture></a>
 </p>
