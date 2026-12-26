@@ -7,7 +7,7 @@
   <img alt="keeeeo" src="./assets/keeeeo-light.svg" width="196">
 </picture>
 
-**Keith Siao** — Full-stack developer &amp; cybersecurity analyst
+Full-Stack Developer
 
 <a href="https://www.linkedin.com/in/keith-siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linkedin-dark.svg"><img alt="LinkedIn" src="./assets/icons/linkedin-light.svg" width="20"></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/keithzheddrick.siao/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/facebook-dark.svg"><img alt="Facebook" src="./assets/icons/facebook-light.svg" width="20"></picture></a>
 
