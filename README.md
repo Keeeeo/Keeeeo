@@ -1,3 +1,7 @@
+<p>
+  <img src="./assets/banner.gif" alt="Killua banner" width="790">
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/keeeeo-dark.svg">
   <img alt="keeeeo" src="./assets/keeeeo-light.svg" width="196">
