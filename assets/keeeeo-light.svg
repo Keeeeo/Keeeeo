@@ -1,20 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -38 306 86" width="306" height="86" role="img" aria-label="keeeeo">
   <style>
+    .wm { animation: fade 6s linear infinite; }
     path { fill: none; stroke: #1f2328; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round;
-           stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw .6s cubic-bezier(.3,.7,.2,1) forwards; }
+           stroke-dasharray: 1; stroke-dashoffset: 1; }
     .o { stroke: #76808a; }
-    @keyframes draw { to { stroke-dashoffset: 0; } }
-    @media (prefers-reduced-motion: reduce) { path { animation: none; stroke-dashoffset: 0; } }
+    .s1 { animation: d1 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s2 { animation: d2 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s3 { animation: d3 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s4 { animation: d4 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s5 { animation: d5 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s6 { animation: d6 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s7 { animation: d7 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    .s8 { animation: d8 6s cubic-bezier(.3,.7,.2,1) infinite; }
+    @keyframes fade { 0%,88%{opacity:1} 96%,100%{opacity:0} }
+    @keyframes d1 { 0%{stroke-dashoffset:1} 10%,100%{stroke-dashoffset:0} }
+    @keyframes d2 { 0%,2.5%{stroke-dashoffset:1} 12.5%,100%{stroke-dashoffset:0} }
+    @keyframes d3 { 0%,4.2%{stroke-dashoffset:1} 14.2%,100%{stroke-dashoffset:0} }
+    @keyframes d4 { 0%,6.7%{stroke-dashoffset:1} 16.7%,100%{stroke-dashoffset:0} }
+    @keyframes d5 { 0%,9.2%{stroke-dashoffset:1} 19.2%,100%{stroke-dashoffset:0} }
+    @keyframes d6 { 0%,11.7%{stroke-dashoffset:1} 21.7%,100%{stroke-dashoffset:0} }
+    @keyframes d7 { 0%,14.2%{stroke-dashoffset:1} 24.2%,100%{stroke-dashoffset:0} }
+    @keyframes d8 { 0%,17.5%{stroke-dashoffset:1} 27.5%,100%{stroke-dashoffset:0} }
+    @media (prefers-reduced-motion: reduce) { .wm, path { animation: none; stroke-dashoffset: 0; opacity: 1; } }
   </style>
-  <!-- k -->
-  <path pathLength="1" d="M2 -30 V40" style="animation-delay:0s"/>
-  <path pathLength="1" d="M30 2 L4 26" style="animation-delay:.15s"/>
-  <path pathLength="1" d="M14 16 L32 40" style="animation-delay:.25s"/>
-  <!-- e e e e -->
-  <path pathLength="1" transform="translate(48 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.4s"/>
-  <path pathLength="1" transform="translate(98 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.55s"/>
-  <path pathLength="1" transform="translate(148 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.7s"/>
-  <path pathLength="1" transform="translate(198 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7" style="animation-delay:.85s"/>
-  <!-- o -->
-  <path pathLength="1" class="o" transform="translate(248 0)" d="M38 20 A18 18 0 1 0 2 20 A18 18 0 1 0 38 20" style="animation-delay:1.05s"/>
+  <g class="wm">
+    <!-- k -->
+    <path class="s1" pathLength="1" d="M2 -30 V40"/>
+    <path class="s2" pathLength="1" d="M30 2 L4 26"/>
+    <path class="s3" pathLength="1" d="M14 16 L32 40"/>
+    <!-- e e e e -->
+    <path class="s4" pathLength="1" transform="translate(48 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7"/>
+    <path class="s5" pathLength="1" transform="translate(98 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7"/>
+    <path class="s6" pathLength="1" transform="translate(148 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7"/>
+    <path class="s7" pathLength="1" transform="translate(198 0)" d="M2 20 H38 A18 18 0 1 0 32.7 32.7"/>
+    <!-- o -->
+    <path class="s8 o" pathLength="1" transform="translate(248 0)" d="M38 20 A18 18 0 1 0 2 20 A18 18 0 1 0 38 20"/>
+  </g>
 </svg>
