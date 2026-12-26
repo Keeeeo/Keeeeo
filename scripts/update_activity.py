@@ -364,7 +364,6 @@ def render_svg(user: dict, mode: str) -> str:
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="3D GitHub activity graph: {total_contribs} contributions ({date_start} to {date_end})">
   <style>.t polygon{{stroke-width:.45;stroke-linejoin:round}}{"".join(lvl_css)}{hover_css}</style>
-  <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{c["bg"]}" stroke="{c["border"]}" stroke-width="1"/>
   <text x="{W - 28}" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="{c["muted"]}">{date_start} / {date_end}</text>
 
   <!-- 5-axis logarithmic contribution radar -->
