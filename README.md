@@ -14,6 +14,8 @@ Full-Stack Developer
 <h4 align="center">Stack</h4>
 
 <p align="center">
+  <img src="./assets/stack/html5.svg" alt="HTML5" title="HTML5" width="32" height="32">&nbsp;&nbsp;&nbsp;
+  <img src="./assets/stack/css3.svg" alt="CSS3" title="CSS3" width="32" height="32">&nbsp;&nbsp;&nbsp;
   <img src="./assets/stack/typescript.svg" alt="TypeScript" title="TypeScript" width="32" height="32">&nbsp;&nbsp;&nbsp;
   <img src="./assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="32" height="32">&nbsp;&nbsp;&nbsp;
   <img src="./assets/stack/react.svg" alt="React" title="React" width="32" height="32">&nbsp;&nbsp;&nbsp;
