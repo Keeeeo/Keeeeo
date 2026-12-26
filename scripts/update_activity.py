@@ -126,7 +126,7 @@ def fetch_graphql(login: str, token: str) -> dict:
     return data["data"]["user"]
 
 
-def iso_bar(cx: float, cy: float, dx: float, dy: float, h: float, cls: str) -> str:
+def iso_bar(cx: float, cy: float, dx: float, dy: float, h: float, cls: str, date_str: str, cnt: int) -> str:
     nx, ny = cx, cy - dy - h
     ex, ey = cx + dx, cy - h
     sx, sy = cx, cy + dy - h
@@ -135,11 +135,22 @@ def iso_bar(cx: float, cy: float, dx: float, dy: float, h: float, cls: str) -> s
     top_pts = f"{nx:.1f},{ny:.1f} {ex:.1f},{ey:.1f} {sx:.1f},{sy:.1f} {wx:.1f},{wy:.1f}"
     left_pts = f"{wx:.1f},{wy:.1f} {sx:.1f},{sy:.1f} {cx:.1f},{cy + dy:.1f} {cx - dx:.1f},{cy:.1f}"
     right_pts = f"{sx:.1f},{sy:.1f} {ex:.1f},{ey:.1f} {cx + dx:.1f},{cy:.1f} {cx:.1f},{cy + dy:.1f}"
+    unit = "commit" if cnt == 1 else "commits"
+    label = f"{date_str}  ·  {cnt} {unit}"
 
     return (
+        f'<g class="day">'
+        f"<title>{label}</title>"
+        f'<g class="bar">'
         f'<polygon class="{cls}l" points="{left_pts}"/>'
         f'<polygon class="{cls}r" points="{right_pts}"/>'
         f'<polygon class="{cls}t" points="{top_pts}"/>'
+        f"</g>"
+        f'<g class="tip" transform="translate(28, 20)">'
+        f'<rect width="232" height="28" rx="6" class="tip-bg"/>'
+        f'<text x="12" y="18.5" class="tip-txt">{label}</text>'
+        f"</g>"
+        f"</g>"
     )
 
 
@@ -300,15 +311,16 @@ def render_svg(user: dict, mode: str) -> str:
     for w_idx, week in enumerate(weeks):
         for d_idx, day in enumerate(week["contributionDays"]):
             cnt = day["contributionCount"]
+            date_str = day["date"]
             cx = ox + (w_idx - d_idx) * dx
             cy = oy + (w_idx + d_idx) * dy
             if cnt == 0:
-                terrain.append(iso_bar(cx, cy, dx * 0.94, dy * 0.94, 4.0, "b0"))
+                terrain.append(iso_bar(cx, cy, dx * 0.94, dy * 0.94, 4.0, "b0", date_str, cnt))
             else:
                 ratio = cnt / max_day
                 lvl = 4 if ratio >= 0.65 else (3 if ratio >= 0.35 else (2 if ratio >= 0.15 else 1))
                 h = 10.0 + min(74.0, 19.0 * (cnt ** 0.52))
-                terrain.append(iso_bar(cx, cy, dx * 0.94, dy * 0.94, h, f"b{lvl}"))
+                terrain.append(iso_bar(cx, cy, dx * 0.94, dy * 0.94, h, f"b{lvl}", date_str, cnt))
 
     lvl_css = [
         f".b0t{{fill:{c['tileTop']};stroke:{c['tileStroke']}}}"
@@ -322,6 +334,23 @@ def render_svg(user: dict, mode: str) -> str:
             f".b{i}r{{fill:{right};stroke:{c['barStroke']}}}"
         )
 
+    hover_stroke = "#ffffff" if mode == "dark" else "#181c20"
+    tip_bg = "#161b22" if mode == "dark" else "#f6f8fa"
+    tip_border = "#30363d" if mode == "dark" else "#d0d7de"
+    hover_css = (
+        ".day .bar{transition:transform .16s cubic-bezier(.22,1,.36,1);cursor:pointer}"
+        ".day .bar polygon{transition:fill .12s ease,stroke .12s ease}"
+        ".day:hover .bar{transform:translateY(-7px)}"
+        f".day:hover .bar polygon:nth-child(1){{fill:#e6edf3;stroke:{hover_stroke};stroke-width:.7}}"
+        f".day:hover .bar polygon:nth-child(2){{fill:#cfd6de;stroke:{hover_stroke};stroke-width:.7}}"
+        f".day:hover .bar polygon:nth-child(3){{fill:#ffffff;stroke:{hover_stroke};stroke-width:.7}}"
+        ".day .tip{opacity:0;pointer-events:none;transition:opacity .12s ease}"
+        ".day:hover .tip{opacity:1}"
+        f".tip-bg{{fill:{tip_bg};stroke:{tip_border};stroke-width:1}}"
+        f".tip-txt{{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;font-weight:600;fill:{c['fg']}}}"
+        "@media(prefers-reduced-motion:reduce){.day .bar,.day .bar polygon,.day .tip{transition:none}}"
+    )
+
     radar_svg = build_radar(900, 214, 108, radar_vals, c)
     donut_svg = build_donut(148, 504, 80, 44, top_langs, c) if top_langs else ""
 
@@ -334,7 +363,7 @@ def render_svg(user: dict, mode: str) -> str:
         footer_items.append(f'<tspan dx="20" font-size="22" font-weight="700" fill="{c["fg"]}">{forks}</tspan> <tspan font-size="14" fill="{c["muted"]}">forks</tspan>')
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="3D GitHub activity graph: {total_contribs} contributions ({date_start} to {date_end})">
-  <style>.t polygon{{stroke-width:.45;stroke-linejoin:round}}{"".join(lvl_css)}</style>
+  <style>.t polygon{{stroke-width:.45;stroke-linejoin:round}}{"".join(lvl_css)}{hover_css}</style>
   <rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="12" fill="{c["bg"]}" stroke="{c["border"]}" stroke-width="1"/>
   <text x="{W - 28}" y="38" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" fill="{c["muted"]}">{date_start} / {date_end}</text>
 
